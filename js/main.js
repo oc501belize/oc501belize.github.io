@@ -5,8 +5,6 @@ const SITE = {
   facebook: "https://www.facebook.com/OptimistClubBelize/",
   instagram: "https://www.instagram.com/optimistclub501belize/",
   tiktok: "https://www.tiktok.com/@oc.501.belize",
-  // Where the "Become a Member!" button goes (a form link, or the contact page)
-  memberLink: "contact.html",
   year: new Date().getFullYear(),
 };
 
@@ -16,7 +14,7 @@ const PAGES = [
   ["our-work.html", "Our Work"],
   ["fundraiser.html", "Fundraiser"],
   ["affiliates.html", "Affiliate Clubs"],
-  ["contact.html", "Contact"],
+  ["contact.html", "Contact Us"],
 ];
 
 const ICONS = {
@@ -42,7 +40,6 @@ function buildHeader() {
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <nav class="nav" aria-label="Main">
       ${links}
-      <a class="btn" href="${SITE.memberLink}">Become a Member!</a>
     </nav>
   </div>`;
 }
