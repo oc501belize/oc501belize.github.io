@@ -3,7 +3,7 @@
 Static website for Optimist Club 501 Belize, built from the club's Canva layout.
 Pages: Home, About Us (incl. the Board), Our Work, Fundraiser, Affiliate Clubs, Contact.
 
-Live site: https://cmstaine.github.io/optimist-club-501-belize/
+Live site: https://oc501belize.github.io/
 
 ## Add the photos
 Every photo spot shows its file name until the image is added. Export each photo from Canva
